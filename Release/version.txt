@@ -1,4 +1,4 @@
-0.0.0.3a
-versions/0.0.0.3a/manifest.txt
-versions/0.0.0.3a/changelog.txt
+0.0.0.4
+versions/0.0.0.4/manifest.txt
+versions/0.0.0.4/changelog.txt
 202612310603 https://github.com/CerberusX1/BeGood/releases/download/launcher/BeGoodSetup_V1.1.0.exe 35160ae704620679b3f46d8d70c04fa36bd3465f2bb92e3783bd23acccfd6a6f 1.1.0

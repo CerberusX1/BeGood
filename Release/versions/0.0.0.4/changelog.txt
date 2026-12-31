@@ -1,0 +1,12 @@
+## Alpha V0.0.0.4 (2026-12-31)
+
+- Saved games: continue one from the main menu, or start a new game with nothing. The game saves after every night and everything you buy.
+- Online, only the host's save counts. Friends start with nothing in it, and get back what they earned in it before.
+- Bring a dead friend back: hold the use key at the pig. It costs half of the money in the pig, at least $15.
+- What a chore needs can no longer be broken or lost.
+- What you earned before this version becomes your first save.
+- You are only half as big as before. The house is not.
+- Drag chairs around and climb on them to reach tables and counters. They scrape, so go slowly.
+- Hiding works: under a table or a bed Wren only finds you if she saw you get under it.
+- Fixed: Wren could see you through walls when something breakable stood in between, and always knew where a small noise came from.
+- Fixed: a picture hung halfway into the doorway of the kids' room.
