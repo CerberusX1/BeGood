@@ -1,0 +1,5 @@
+## Alpha V0.0.0.3a (2026-12-31)
+
+- Fixed: on the first start after installing or updating, the main menu never appeared.
+- Wren only shows her head now when she looks at you in the main menu.
+- She has new places to look from. Sometimes she hangs upside down.
