@@ -1,0 +1,13 @@
+## Alpha V0.0.0.3 (2026-12-31)
+
+- Wren is much creepier: a new look, a new way of moving, and she speaks now. Listen for the clicking in her throat.
+- A much bigger house: more rooms, an upstairs, and a cellar.
+- New hands: hold the button to pick something up and carry it, let go to drop it, move and let go to throw it.
+- Open and close closets and cupboards by hand. Crouch to get under a bed.
+- Lots more to smash for money. Some things do something when you pick them up, and there are traps.
+- Pick which kid you play as.
+- Running costs breath. When it runs out, you walk.
+- More upgrades in the hideout.
+- If you die, you can watch the others.
+- New look for menus and text, new footsteps, and Enter no longer changes the window mode.
+- The first start, and the first one after an update or a new video card or driver, gets the graphics ready behind a loading screen.
