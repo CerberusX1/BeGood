@@ -1,0 +1,11 @@
+## Alpha V0.0.0.2a (2026-12-30)
+
+- A new game: you are at your babysitter's house, and she is not herself. Get out.
+- Six ways out, a different one each time. The rest are sealed. Do the chores and find the numbers to open it.
+- Wren hunts you now, and she kills. You have health, plasters, and places to hide. Crouch to get under things.
+- Pick things up and throw them to break them.
+- Spend what you find in the hideout before the next night.
+- A real, dark house, real people, and a flashlight.
+- Options: controls, picture, sound. The mouse turns the view properly.
+- New sounds and music. Best with headphones: every sound comes from where it happens.
+- The main menu is inside the house. Keep an eye on the corners.
